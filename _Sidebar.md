@@ -1,1 +1,1 @@
-[Coding Rules](ssss)
+[Coding Rules](https://github.com/aqmail/aQmail/wiki/Coding-Rules)
