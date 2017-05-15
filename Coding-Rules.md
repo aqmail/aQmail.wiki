@@ -8,9 +8,9 @@ Example: in fixq.sh we have
 ```....```
 
 After the build the executable looks:
-```#!/bin/sh
-```# WARNING: This file was auto-generated. Do not edit!
+#!/bin/sh
+# WARNING: This file was auto-generated. Do not edit!
 
-```QMAILDIR=/usr/local/qmail```
+QMAILDIR=/usr/local/qmail
 
 The variable QMAILDIR will be used here further.
