@@ -8,8 +8,8 @@ Example: in fixq.sh we have
 ```....```
 
 After the build the executable looks:
-```#!/bin/sh```
-```# WARNING: This file was auto-generated. Do not edit!```
+```#!/bin/sh
+```# WARNING: This file was auto-generated. Do not edit!
 
 ```QMAILDIR=/usr/local/qmail```
 
