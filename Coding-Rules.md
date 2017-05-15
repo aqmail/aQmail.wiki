@@ -7,5 +7,11 @@ Example: in qmail-fixq.sh we have
     QMAILDIR=QMAILHOME
     ....
 
+After the build qmail-fixq has:
+
+    #!/bin/sh
+    # WARNING: This file was auto-generated. Do not edit!
+    
+    QMAILDIR=/usr/local/qmail
 
 The variable QMAILDIR will be used here further.
